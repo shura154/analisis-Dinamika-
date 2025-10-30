@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+     margin: 20px;
+      line-height: 1.6;
+}
+
+h1, h2 { 
+    color: #2c3e50;
+}
+
+section { 
+    margin-bottom: 30px;
+}
+
+table {
+     width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+
+th, td { 
+    border: 1px solid #ddd; 
+    padding: 10px; text-align: left; 
+
+}    
+
+th { 
+    background-color: #f2f2f2;
+}
+
+ul {
+    margin: 0; 
+    padding-left: 20px; 
+}
+
+footer { 
+     text-align: center;
+     margin-top: 40px; 
+     border-top: 1px solid #ccc;
+    padding-top: 10px; 
+}
+
+
